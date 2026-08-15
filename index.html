@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ginigathhena — Gateway to the Central Highlands | Sri Lanka</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Leaflet.js — powers the functional GIS Geo-Portal map -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+    <!-- Custom Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Ambient Glowing Spheres (Background visual elements inspired by template) -->
+    <div class="glow-orb orb-1"></div>
+    <div class="glow-orb orb-2"></div>
+    <div class="glow-orb orb-3"></div>
+
+    <!-- Main Glassmorphic Web Container Window -->
+<div class="app-window">
+        <!-- Top Window Header Bar -->
+        <header class="window-bar">
+            <div class="window-address">
+                <i class="fa-solid fa-lock text-emerald"></i>
+                <span>www.ginigathhena.lk</span>
+            </div>
+            <div class="window-actions">
+                <span class="badge-live"><i class="fa-solid fa-circle text-neon-dot"></i> CENTRAL PROVINCE</span>
+            </div>
+        </header>
+
+        <!-- Navigation Bar -->
+        <nav class="navbar">
+            <div class="nav-brand">
+                <i class="fa-solid fa-mountain-sun logo-icon"></i>
+                <span class="logo-text">GINIGATHHENA<span class="logo-dot">.</span></span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home" class="nav-link active"><i class="fa-solid fa-house"></i> Home</a></li>
+                <li><a href="#about" class="nav-link"><i class="fa-solid fa-circle-info"></i> About</a></li>
+                <li><a href="#geo-portal" class="nav-link"><i class="fa-solid fa-map-location-dot"></i> Geo-Portal</a></li>
+                <li><a href="#community" class="nav-link"><i class="fa-solid fa-users"></i> Community</a></li>
+            </ul>
+            <div class="nav-actions">
+                <a href="#geo-portal" class="btn btn-primary"><i class="fa-solid fa-compass"></i> Explore Map</a>
+            </div>
+        </nav>
+
+        <!-- Main Scrollable Content -->
+        <main class="main-content">
+
+            <!-- Hero Section with Looping Background Video -->
+            <section id="home" class="hero-section">
+                <div class="video-container">
+                    <!-- HTML5 Video loop with dark green gradient overlay -->
+                    <video autoplay loop muted playsinline class="hero-video">
+                        <source src="hero-background.mp4" type="video/mp4">
+                        Your browser does not support the video tag.
+                    </video>
+                    <div class="hero-overlay"></div>
+                </div>
+
+                <div class="hero-content">
+                    <div class="hero-badge">
+                        <i class="fa-solid fa-seedling"></i> Gateway to Sri Lanka's Central Highlands
+                    </div>
+                    <h1 class="hero-title">
+                        Discover <span class="gradient-text">Ginigathhena</span>
+                    </h1>
+                    <p class="hero-subtitle">
+                        Nestled in Nuwara Eliya district at 680m elevation, Ginigathhena is a paradise of cascading waterfalls, emerald tea valleys, and mist-laden rainforests.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#geo-portal" class="btn btn-emerald"><i class="fa-solid fa-layer-group"></i> GIS Geo-Portal</a>
+                        <a href="#features" class="btn btn-glass"><i class="fa-solid fa-play"></i> Experience Village</a>
+                    </div>
+
+                    <!-- Micro Metrics Bar -->
+                    <div class="hero-metrics">
+                        <div class="metric-item">
+                            <span class="metric-val">680m</span>
+                            <span class="metric-lbl">Elevation</span>
+                        </div>
+                        <div class="metric-divider"></div>
+                        <div class="metric-item">
+                            <span class="metric-val">2+</span>
+                            <span class="metric-lbl">Major Rivers</span>
+                        </div>
+                        <div class="metric-divider"></div>
+                        <div class="metric-item">
+                            <span class="metric-val">Aberdeen</span>
+                            <span class="metric-lbl">Famous Falls</span>
+                        </div>
+                        <div class="metric-divider"></div>
+                        <div class="metric-item">
+                            <span class="metric-val">100%</span>
+                            <span class="metric-lbl">Pure Eco-Beauty</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- About Section -->
+            <section id="about" class="section-container">
+                <div class="section-header">
+                    <span class="section-tag"><i class="fa-solid fa-compass"></i> HERITAGE & LOCATION</span>
+                    <h2 class="section-title">An Emerald Haven in Nuwara Eliya</h2>
+                    <p class="section-desc">Positioned at the crucial junction connecting Colombo, Hatton, and Kandy, Ginigathhena stands as the historical gateway to Sri Pada (Adam's Peak) and Sri Lanka's tea realm.</p>
+                </div>
+
+                <div class="about-grid">
+                    <div class="about-card main-about">
+                        <div class="card-glass-glow"></div>
+                        <div class="about-icon"><i class="fa-solid fa-water"></i></div>
+                        <h3>The Water & Power Cradle</h3>
+                        <p>Ginigathhena is blessed by the confluence of Kehelgamu Oya and Maskeliya Oya, feeding into the mighty Kelani River. It serves as the historic cornerstone of Sri Lanka’s hydroelectric power generation with the iconic Laxapana complex.</p>
+                        <div class="card-tags">
+                            <span class="mini-tag">Laxapana Falls</span>
+                            <span class="mini-tag">Aberdeen Falls</span>
+                            <span class="mini-tag">Kelani River</span>
+                        </div>
+                    </div>
+
+                    <div class="about-card side-about">
+                        <div class="about-icon"><i class="fa-solid fa-leaf"></i></div>
+                        <h3>Tea Culture & Ecology</h3>
+                        <p>Surrounded by misty green slopes, high-altitude tea plantations flourish alongside rich tropical flora, hosting rare endemic bird species and tranquil mountain streams.</p>
+                    </div>
+
+                    <div class="about-card side-about">
+                        <div class="about-icon"><i class="fa-solid fa-route"></i></div>
+                        <h3>Highland Gateway</h3>
+                        <p>Historically known as a crucial stopover point for pilgrims journeying to Sri Pada and travelers ascending into the tea country of Nuwara Eliya.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Village Features Grid (Glassmorphism Cards) -->
+            <section id="features" class="section-container">
+                <div class="section-header">
+                    <span class="section-tag"><i class="fa-solid fa-cubes"></i> EXPLORE VILLAGE HIGHLIGHTS</span>
+                    <h2 class="section-title">Creative Design Layout & Features</h2>
+                    <p class="section-desc">Interactive cards displaying the natural, cultural, and technological aspects of Ginigathhena.</p>
+                </div>
+
+                <div class="feature-grid">
+                    <!-- Feature Card 1 -->
+                    <div class="feature-card">
+                        <div class="feature-badge"><i class="fa-solid fa-shield-halved"></i> 98m Height</div>
+                        <div class="feature-icon-wrapper">
+                            <i class="fa-solid fa-water"></i>
+                        </div>
+                        <h3 class="feature-title">Aberdeen Falls</h3>
+                        <p class="feature-body">A breathtaking 98-meter waterfall nestled inside thick evergreen woods, named after Aberdeen, Scotland. Features a majestic plunge pool surrounded by basalt rocks.</p>
+                        <div class="feature-footer">
+                            <span class="feature-link">Explore Trail <i class="fa-solid fa-arrow-right"></i></span>
+                            <span class="tech-chip">ECO-ZONE</span>
+                        </div>
+                    </div>
+
+                    <!-- Feature Card 2 -->
+                    <div class="feature-card highlight-card">
+                        <div class="feature-badge glow-badge"><i class="fa-solid fa-bolt"></i> Hydro Power</div>
+                        <div class="feature-icon-wrapper active-glow">
+                            <i class="fa-solid fa-plug-circle-bolt"></i>
+                        </div>
+                        <h3 class="feature-title">Laxapana Hydro Complex</h3>
+                        <p class="feature-body">The pioneer of Sri Lanka’s clean hydroelectric energy infrastructure, fed by the roaring rivers carved through the mountains around Ginigathhena.</p>
+                        <div class="feature-footer">
+                            <span class="feature-link">Read History <i class="fa-solid fa-arrow-right"></i></span>
+                            <span class="tech-chip highlight-chip">ENERGY</span>
+                        </div>
+                    </div>
+
+                    <!-- Feature Card 3 -->
+                    <div class="feature-card">
+                        <div class="feature-badge"><i class="fa-solid fa-cloud-sun"></i> Highland Climate</div>
+                        <div class="feature-icon-wrapper">
+                            <i class="fa-solid fa-cloud-showers-water"></i>
+                        </div>
+                        <h3 class="feature-title">Mist & Rain Ecosystem</h3>
+                        <p class="feature-body">Experiencing lush monsoonal rainfall, creating vibrant cloud forest pockets and ideal conditions for premium Ceylon black tea gardens.</p>
+                        <div class="feature-footer">
+                            <span class="feature-link">Climate Data <i class="fa-solid fa-arrow-right"></i></span>
+                            <span class="tech-chip">AGRI</span>
+                        </div>
+                    </div>
+
+                    <!-- Feature Card 4 -->
+                    <div class="feature-card">
+                        <div class="feature-badge"><i class="fa-solid fa-person-hiking"></i> Adventure</div>
+                        <div class="feature-icon-wrapper">
+                            <i class="fa-solid fa-person-walking-luggage"></i>
+                        </div>
+                        <h3 class="feature-title">Highland Trekking</h3>
+                        <p class="feature-body">Scenic mountain routes leading through tea estates, river gorges, hanging bridges, and tranquil rural hamlets in Central Sri Lanka.</p>
+                        <div class="feature-footer">
+                            <span class="feature-link">View Routes <i class="fa-solid fa-arrow-right"></i></span>
+                            <span class="tech-chip">TRAILS</span>
+                        </div>
+                    </div>
+
+                    <!-- Feature Card 5 -->
+                    <div class="feature-card">
+                        <div class="feature-badge"><i class="fa-solid fa-frog"></i> Biodiversity</div>
+                        <div class="feature-icon-wrapper">
+                            <i class="fa-solid fa-tree"></i>
+                        </div>
+                        <h3 class="feature-title">Flora & Fauna Sanctuary</h3>
+                        <p class="feature-body">Home to endemic amphibians, vibrant butterflies, rare ferns, and native bird species thriving in the protected watershed forests.</p>
+                        <div class="feature-footer">
+                            <span class="feature-link">Species Catalog <i class="fa-solid fa-arrow-right"></i></span>
+                            <span class="tech-chip">BIO-DIVERSITY</span>
+                        </div>
+                    </div>
+
+                    <!-- Feature Card 6 -->
+                    <div class="feature-card">
+                        <div class="feature-badge"><i class="fa-solid fa-people-roof"></i> Culture</div>
+                        <div class="feature-icon-wrapper">
+                            <i class="fa-solid fa-hands-holding-circle"></i>
+                        </div>
+                        <h3 class="feature-title">Community Heritage</h3>
+                        <p class="feature-body">Warm rural hospitality, traditional Sri Lankan hill-country cuisine, organic tea processing, and rich folklore preserved for generations.</p>
+                        <div class="feature-footer">
+                            <span class="feature-link">Learn More <i class="fa-solid fa-arrow-right"></i></span>
+                            <span class="tech-chip">HERITAGE</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Geo-Portal Section -->
+            <section id="geo-portal" class="section-container">
+                <div class="section-header">
+                    <span class="section-tag"><i class="fa-solid fa-globe"></i> GEOGRAPHIC INFORMATION SYSTEM</span>
+                    <h2 class="section-title">Ginigathhena Interactive Geo-Portal</h2>
+                    <p class="section-desc">Explore spatial mapping, elevation profiles, waterfall coordinates, and environmental layers.</p>
+                </div>
+
+                <div class="geoportal-wrapper">
+                    <!-- GIS Map Box Frame -->
+                    <div class="map-frame">
+                        <div class="map-overlay-badge">
+                            <i class="fa-solid fa-satellite"></i> GIS LIVE LAYER ACTIVE
+                        </div>
+                        <!-- Live Leaflet GIS Map (centered on Ginigathhena) -->
+                        <!-- Spatial layers (waterfalls/basins, tea estates, hydropower reservoirs, trails) -->
+                        <!-- are added/removed dynamically by geoportal.js based on the Spatial Layers toggles. -->
+                        <div id="geoportal-map" class="interactive-map"></div>
+                        <div class="map-coordinates-bar">
+                            <span><i class="fa-solid fa-location-crosshairs text-emerald"></i> 6°59′0″ N, 80°29′0″ E</span>
+                            <span><i class="fa-solid fa-mountain text-emerald"></i> Elevation: 680m (2,231 ft)</span>
+                            <span><i class="fa-solid fa-layer-group text-emerald"></i> District: Nuwara Eliya</span>
+                        </div>
+                    </div>
+
+                    <!-- Sidebar Control Panel -->
+                    <div class="geoportal-sidebar">
+                        <h3><i class="fa-solid fa-sliders text-emerald"></i> Spatial Layers</h3>
+                        <ul class="layer-list">
+                            <li class="layer-item active" id="layer-item-water">
+                                <span class="layer-info"><i class="fa-solid fa-water text-emerald"></i> Waterfalls & Basins</span>
+                                <input type="checkbox" checked class="custom-toggle" data-layer="water" aria-label="Toggle Waterfalls & Basins layer">
+                            </li>
+                            <li class="layer-item" id="layer-item-tea">
+                                <span class="layer-info"><i class="fa-solid fa-leaf text-emerald"></i> Tea Estates Boundary</span>
+                                <input type="checkbox" checked class="custom-toggle" data-layer="tea" aria-label="Toggle Tea Estates Boundary layer">
+                            </li>
+                            <li class="layer-item" id="layer-item-hydro">
+                                <span class="layer-info"><i class="fa-solid fa-bolt text-emerald"></i> Hydropower Reservoirs</span>
+                                <input type="checkbox" checked class="custom-toggle" data-layer="hydro" aria-label="Toggle Hydropower Reservoirs layer">
+                            </li>
+                            <li class="layer-item" id="layer-item-trails">
+                                <span class="layer-info"><i class="fa-solid fa-person-hiking text-emerald"></i> Trekking & Hiking Trails</span>
+                                <input type="checkbox" class="custom-toggle" data-layer="trails" aria-label="Toggle Trekking & Hiking Trails layer">
+                            </li>
+                        </ul>
+
+                        <div class="gis-stat-box">
+                            <div class="gis-stat-title">Region Watershed Capacity</div>
+                            <div class="progress-bar-bg">
+                                <div class="progress-bar-fill" id="watershed-progress-fill" style="width: 88%;"></div>
+                            </div>
+                            <div class="gis-stat-val" id="watershed-progress-label">88% Annual Rainfall Catchment</div>
+                        </div>
+
+                        <button class="btn btn-emerald btn-full" id="download-geojson-btn" type="button"><i class="fa-solid fa-download"></i> Download Spatial GeoJSON</button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Community Engagement Section -->
+            <section id="community" class="section-container">
+                <div class="section-header">
+                    <span class="section-tag"><i class="fa-solid fa-comments"></i> LOCAL ENGAGEMENT</span>
+                    <h2 class="section-title">Community Hub & Feedback</h2>
+                    <p class="section-desc">Connect with locals, share eco-tourism insights, and join community conservation initiatives.</p>
+                </div>
+
+                <div class="community-grid community-grid-centered">
+                    <!-- Input / Submission Form -->
+                    <div class="community-form-card">
+                        <h3 class="sub-heading"><i class="fa-solid fa-pen-to-square text-emerald"></i> Join the Conversation</h3>
+                        <form onsubmit="event.preventDefault(); alert('Thank you for contributing to the Ginigathhena Community Hub!');" class="glass-form">
+                            <div class="form-group">
+                                <label>Your Name</label>
+                                <input type="text" placeholder="e.g. Kasun Perera" required class="glass-input">
+                            </div>
+                            <div class="form-group">
+                                <label>Email Address</label>
+                                <input type="email" placeholder="kasun@example.com" required class="glass-input">
+                            </div>
+                            <div class="form-group">
+                                <label>Category</label>
+                                <select class="glass-input">
+                                    <option>Eco-Tourism & Waterfalls</option>
+                                    <option>Local Community Event</option>
+                                    <option>Geo-Portal Data Suggestion</option>
+                                    <option>Conservation Project</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label>Message / Comment</label>
+                                <textarea rows="4" placeholder="Share your thoughts, photos, or updates about Ginigathhena..." required class="glass-input"></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-emerald btn-full"><i class="fa-solid fa-paper-plane"></i> Submit Post</button>
+                        </form>
+                    </div>
+                </div>
+
+                <!-- Social Links Bar -->
+                <div class="social-links-bar">
+                    <span class="social-label">Follow & Connect with Ginigathhena:</span>
+                    <div class="social-icons">
+                        <a href="#" class="social-btn"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#" class="social-btn"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#" class="social-btn"><i class="fa-brands fa-youtube"></i></a>
+                        <a href="#" class="social-btn"><i class="fa-brands fa-x-twitter"></i></a>
+                        <a href="#" class="social-btn"><i class="fa-brands fa-whatsapp"></i></a>
+                    </div>
+                </div>
+            </section>
+
+        </main>
+
+        <!-- Footer -->
+        <footer class="app-footer">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="logo-text">GINIGATHHENA<span class="logo-dot">.</span></div>
+                    <p>Central Highlands Gateway, Nuwara Eliya District, Sri Lanka.</p>
+                </div>
+                <div class="footer-quick-links">
+                    <a href="#home">Home</a>
+                    <a href="#about">About</a>
+                    <a href="#geo-portal">Geo-Portal</a>
+                    <a href="#community">Community</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Ginigathhena Village Community & GIS Portal. Designed with Dark Green Glassmorphic UI.</p>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Leaflet.js engine -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+    <!-- Geo-Portal spatial layer logic (map init, GeoJSON layers, toggles, legend, GeoJSON export) -->
+    <script src="geoportal.js"></script>
+</body>
+</html>
